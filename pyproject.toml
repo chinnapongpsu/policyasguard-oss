@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "policyasguard"
+version = "0.1.0"
+description = "Local, programmable guardrail for external LLM use under changing policies"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+detector = ["torch>=2.6", "transformers>=5"]
+
+[project.scripts]
+policyasguard = "policyasguard.cli:main"
+
+[tool.setuptools]
+packages = ["policyasguard"]

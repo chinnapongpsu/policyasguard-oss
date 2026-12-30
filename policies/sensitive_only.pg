@@ -1,0 +1,14 @@
+policy sensitive_only
+fact name : detected
+fact contact : detected
+fact address : detected
+fact gov_id : detected
+fact financial : detected
+fact credential : detected
+fact health : detected
+fact special : detected
+fact other_id : detected
+default allow
+rule sensitive : local when health or special
+rule identified : local when name and (contact or address or other_id)
+rule secret : block when credential

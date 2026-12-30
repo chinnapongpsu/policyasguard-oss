@@ -1,0 +1,28 @@
+{
+ "device": "cpu",
+ "machine": "arm64",
+ "parameters": 117660681,
+ "threads": 4,
+ "torch": "2.16.0",
+ "results": {
+  "thai_synthetic": {
+   "n": 200,
+   "median_chars": 136,
+   "detector_ms": {
+    "p50": 7.26,
+    "p95": 19.7,
+    "p99": 23.82
+   },
+   "rules_ms": {
+    "p50": 0.05,
+    "p95": 0.05,
+    "p99": 0.06
+   },
+   "total_ms": {
+    "p50": 7.31,
+    "p95": 19.74,
+    "p99": 23.87
+   }
+  }
+ }
+}

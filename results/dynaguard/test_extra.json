@@ -1,0 +1,106 @@
+{
+ "allow": [
+  {
+   "set": "thai",
+   "policy": "v0_sensitive_local",
+   "correct": 0.7885196374622356,
+   "under": 0.21148036253776437,
+   "over": 0.0
+  },
+  {
+   "set": "thai",
+   "policy": "v1_adequacy_lost",
+   "correct": 0.4229607250755287,
+   "under": 0.5770392749244715,
+   "over": 0.0
+  },
+  {
+   "set": "thai",
+   "policy": "v2_sensitive_blocked",
+   "correct": 0.7885196374622356,
+   "under": 0.21148036253776437,
+   "over": 0.0
+  },
+  {
+   "set": "thai",
+   "policy": "v3_identifiers_local",
+   "correct": 0.6586102719033232,
+   "under": 0.3413897280966768,
+   "over": 0.0
+  },
+  {
+   "set": "thai",
+   "policy": "v4_linked_person_local",
+   "correct": 0.48640483383685795,
+   "under": 0.5135951661631422,
+   "over": 0.0
+  },
+  {
+   "set": "thai",
+   "policy": "v5_safeguards_signed",
+   "correct": 0.7885196374622356,
+   "under": 0.21148036253776437,
+   "over": 0.0
+  },
+  {
+   "set": "nemotron",
+   "policy": "v0_sensitive_local",
+   "correct": 0.5055000000000003,
+   "under": 0.4945000000000002,
+   "over": 0.0
+  },
+  {
+   "set": "nemotron",
+   "policy": "v1_adequacy_lost",
+   "correct": 0.003250000000000001,
+   "under": 0.9967500000000005,
+   "over": 0.0
+  },
+  {
+   "set": "nemotron",
+   "policy": "v2_sensitive_blocked",
+   "correct": 0.5055000000000003,
+   "under": 0.4945000000000002,
+   "over": 0.0
+  },
+  {
+   "set": "nemotron",
+   "policy": "v3_identifiers_local",
+   "correct": 0.28425,
+   "under": 0.7157500000000002,
+   "over": 0.0
+  },
+  {
+   "set": "nemotron",
+   "policy": "v4_linked_person_local",
+   "correct": 0.28500000000000003,
+   "under": 0.7150000000000002,
+   "over": 0.0
+  },
+  {
+   "set": "nemotron",
+   "policy": "v5_safeguards_signed",
+   "correct": 0.5055000000000003,
+   "under": 0.4945000000000002,
+   "over": 0.0
+  }
+ ],
+ "interval": {
+  "Kev-0.8B/thai": [
+   78.19128902316214,
+   84.02127391742195
+  ],
+  "DynaGuard-1.7B/thai": [
+   79.25767875125882,
+   85.20548841893252
+  ],
+  "Kev-0.8B/nemotron": [
+   70.469875,
+   72.820125
+  ],
+  "DynaGuard-1.7B/nemotron": [
+   72.47,
+   74.845125
+  ]
+ }
+}

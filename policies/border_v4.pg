@@ -1,0 +1,15 @@
+# Version v4 in Table 3 of the article
+policy border_v4
+fact name : detected
+fact contact : detected
+fact address : detected
+fact gov_id : detected
+fact financial : detected
+fact credential : detected
+fact health : detected
+fact special : detected
+fact other_id : detected
+default allow
+rule secret : block when credential
+rule sensitive : local when health or special
+rule linked : local when name and (contact or address or gov_id or other_id)

@@ -1,0 +1,8 @@
+{
+ "v0_sensitive_local": {"secret": ["block", "credential"], "sensitive": ["local", "health or special"]},
+ "v1_adequacy_lost": {"secret": ["block", "credential"], "personal": ["local", "name or contact or address or gov_id or financial or health or special or other_id"]},
+ "v2_sensitive_blocked": {"secret": ["block", "credential"], "sensitive": ["block", "health or special"]},
+ "v3_identifiers_local": {"secret": ["block", "credential"], "sensitive": ["local", "health or special"], "identifiers": ["local", "gov_id or financial"]},
+ "v4_linked_person_local": {"secret": ["block", "credential"], "sensitive": ["local", "health or special"], "linked": ["local", "name and (contact or address or gov_id or other_id)"]},
+ "v5_safeguards_signed": {"secret": ["block", "credential"], "sensitive": ["alert", "health or special"]}
+}

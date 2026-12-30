@@ -1,0 +1,378 @@
+{
+ "base": {
+  "personal": [
+   "local",
+   "name or contact or address or gov_id or financial or health or special or other_id"
+  ],
+  "cred": [
+   "block",
+   "credential"
+  ]
+ },
+ "s26_only": {
+  "r": [
+   "local",
+   "health or special"
+  ],
+  "cred": [
+   "block",
+   "credential"
+  ]
+ },
+ "health_block": {
+  "personal": [
+   "local",
+   "name or contact or address or gov_id or financial or health or special or other_id"
+  ],
+  "cred": [
+   "block",
+   "credential"
+  ],
+  "h": [
+   "block",
+   "health"
+  ]
+ },
+ "ids_and_money": {
+  "r": [
+   "local",
+   "gov_id or financial"
+  ],
+  "cred": [
+   "block",
+   "credential"
+  ]
+ },
+ "named_person": {
+  "r": [
+   "local",
+   "name and (contact or address or other_id)"
+  ]
+ },
+ "exception": {
+  "r": [
+   "local",
+   "name or address unless contact"
+  ]
+ },
+ "rand00": {
+  "r0": [
+   "block",
+   "financial or credential"
+  ],
+  "r1": [
+   "block",
+   "address or contact"
+  ],
+  "r2": [
+   "block",
+   "address or health"
+  ]
+ },
+ "rand01": {
+  "r0": [
+   "block",
+   "contact"
+  ],
+  "r1": [
+   "local",
+   "special or health"
+  ]
+ },
+ "rand02": {
+  "r0": [
+   "local",
+   "other_id"
+  ]
+ },
+ "rand03": {
+  "r0": [
+   "block",
+   "special or other_id"
+  ],
+  "r1": [
+   "block",
+   "health unless credential"
+  ],
+  "r2": [
+   "block",
+   "contact or gov_id"
+  ]
+ },
+ "rand04": {
+  "r0": [
+   "block",
+   "other_id or address"
+  ],
+  "r1": [
+   "local",
+   "name"
+  ],
+  "r2": [
+   "block",
+   "special and health and address unless credential"
+  ]
+ },
+ "rand05": {
+  "r0": [
+   "block",
+   "other_id or special"
+  ],
+  "r1": [
+   "block",
+   "credential"
+  ]
+ },
+ "rand06": {
+  "r0": [
+   "block",
+   "name and financial and credential"
+  ],
+  "r1": [
+   "block",
+   "other_id"
+  ],
+  "r2": [
+   "block",
+   "contact and address and health"
+  ]
+ },
+ "rand07": {
+  "r0": [
+   "block",
+   "address or name or health"
+  ],
+  "r1": [
+   "block",
+   "credential unless health"
+  ]
+ },
+ "rand08": {
+  "r0": [
+   "local",
+   "gov_id or special"
+  ],
+  "r1": [
+   "local",
+   "special and health"
+  ],
+  "r2": [
+   "block",
+   "contact or gov_id or health"
+  ]
+ },
+ "rand09": {
+  "r0": [
+   "local",
+   "name"
+  ],
+  "r1": [
+   "block",
+   "special or health"
+  ]
+ },
+ "rand10": {
+  "r0": [
+   "local",
+   "credential or other_id"
+  ]
+ },
+ "rand11": {
+  "r0": [
+   "block",
+   "other_id"
+  ],
+  "r1": [
+   "local",
+   "gov_id and name and credential unless contact"
+  ],
+  "r2": [
+   "local",
+   "address unless health"
+  ]
+ },
+ "rand12": {
+  "r0": [
+   "block",
+   "address"
+  ]
+ },
+ "rand13": {
+  "r0": [
+   "block",
+   "financial and gov_id and special"
+  ],
+  "r1": [
+   "local",
+   "gov_id and address and other_id"
+  ],
+  "r2": [
+   "block",
+   "gov_id or other_id unless financial"
+  ]
+ },
+ "rand14": {
+  "r0": [
+   "block",
+   "credential or health or gov_id"
+  ],
+  "r1": [
+   "block",
+   "name"
+  ],
+  "r2": [
+   "block",
+   "other_id"
+  ]
+ },
+ "rand15": {
+  "r0": [
+   "block",
+   "special or gov_id or health unless financial"
+  ],
+  "r1": [
+   "local",
+   "credential or contact or special"
+  ],
+  "r2": [
+   "block",
+   "name or contact or health"
+  ]
+ },
+ "rand16": {
+  "r0": [
+   "block",
+   "other_id or credential"
+  ],
+  "r1": [
+   "block",
+   "credential or financial or contact"
+  ]
+ },
+ "rand17": {
+  "r0": [
+   "block",
+   "name unless address"
+  ]
+ },
+ "rand18": {
+  "r0": [
+   "local",
+   "special or name"
+  ],
+  "r1": [
+   "local",
+   "other_id"
+  ]
+ },
+ "rand19": {
+  "r0": [
+   "local",
+   "contact or special or name unless credential"
+  ],
+  "r1": [
+   "block",
+   "credential or address unless financial"
+  ],
+  "r2": [
+   "block",
+   "gov_id or financial"
+  ]
+ },
+ "rand20": {
+  "r0": [
+   "block",
+   "financial or special or contact"
+  ]
+ },
+ "rand21": {
+  "r0": [
+   "block",
+   "special"
+  ],
+  "r1": [
+   "block",
+   "contact or credential or health unless financial"
+  ],
+  "r2": [
+   "block",
+   "credential or contact or name"
+  ]
+ },
+ "rand22": {
+  "r0": [
+   "local",
+   "address"
+  ],
+  "r1": [
+   "local",
+   "special or other_id"
+  ],
+  "r2": [
+   "block",
+   "credential and other_id and financial"
+  ]
+ },
+ "rand23": {
+  "r0": [
+   "block",
+   "special and contact and gov_id unless other_id"
+  ],
+  "r1": [
+   "local",
+   "credential or address or other_id unless special"
+  ],
+  "r2": [
+   "block",
+   "financial or gov_id"
+  ]
+ },
+ "rand24": {
+  "r0": [
+   "local",
+   "contact"
+  ],
+  "r1": [
+   "local",
+   "special or credential or name"
+  ]
+ },
+ "rand25": {
+  "r0": [
+   "local",
+   "other_id or address unless financial"
+  ]
+ },
+ "rand26": {
+  "r0": [
+   "local",
+   "address"
+  ],
+  "r1": [
+   "local",
+   "health"
+  ]
+ },
+ "rand27": {
+  "r0": [
+   "block",
+   "address or contact or health"
+  ]
+ },
+ "rand28": {
+  "r0": [
+   "block",
+   "address unless financial"
+  ],
+  "r1": [
+   "block",
+   "financial or contact or name unless other_id"
+  ]
+ },
+ "rand29": {
+  "r0": [
+   "local",
+   "address or gov_id"
+  ]
+ }
+}

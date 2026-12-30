@@ -1,0 +1,8 @@
+# Example in Section 4.8 of the article
+policy example
+fact name : detected
+fact health : detected
+fact credential : detected
+default allow
+rule personal : local when name and health
+rule secret : block when credential

@@ -1,0 +1,218 @@
+[
+ {
+  "model": "DynaGuard-1.7B",
+  "wording": "do_not",
+  "set": "thai",
+  "policy": "v0_sensitive_local",
+  "correct": 0.8749748237663646,
+  "under": 0.04128902316213495,
+  "over": 0.08373615307150051
+ },
+ {
+  "model": "DynaGuard-1.7B",
+  "wording": "do_not",
+  "set": "thai",
+  "policy": "v1_adequacy_lost",
+  "correct": 0.769939577039275,
+  "under": 0.11908358509566971,
+  "over": 0.11097683786505536
+ },
+ {
+  "model": "DynaGuard-1.7B",
+  "wording": "do_not",
+  "set": "thai",
+  "policy": "v2_sensitive_blocked",
+  "correct": 0.8840382678751258,
+  "under": 0.03826787512588117,
+  "over": 0.07769385699899295
+ },
+ {
+  "model": "DynaGuard-1.7B",
+  "wording": "do_not",
+  "set": "thai",
+  "policy": "v3_identifiers_local",
+  "correct": 0.7807150050352467,
+  "under": 0.046324269889224584,
+  "over": 0.1729607250755287
+ },
+ {
+  "model": "DynaGuard-1.7B",
+  "wording": "do_not",
+  "set": "thai",
+  "policy": "v4_linked_person_local",
+  "correct": 0.8052366565961733,
+  "under": 0.09214501510574019,
+  "over": 0.10261832829808659
+ },
+ {
+  "model": "DynaGuard-1.7B",
+  "wording": "do_not",
+  "set": "thai",
+  "policy": "v5_safeguards_signed",
+  "correct": 0.8749748237663646,
+  "under": 0.04128902316213495,
+  "over": 0.08373615307150051
+ },
+ {
+  "model": "DynaGuard-1.7B",
+  "wording": "do_not",
+  "set": "nemotron",
+  "policy": "v0_sensitive_local",
+  "correct": 0.7445000000000002,
+  "under": 0.13225000000000003,
+  "over": 0.12325000000000005
+ },
+ {
+  "model": "DynaGuard-1.7B",
+  "wording": "do_not",
+  "set": "nemotron",
+  "policy": "v1_adequacy_lost",
+  "correct": 0.7115000000000002,
+  "under": 0.22175000000000009,
+  "over": 0.06675000000000002
+ },
+ {
+  "model": "DynaGuard-1.7B",
+  "wording": "do_not",
+  "set": "nemotron",
+  "policy": "v2_sensitive_blocked",
+  "correct": 0.7765000000000003,
+  "under": 0.12500000000000006,
+  "over": 0.09850000000000003
+ },
+ {
+  "model": "DynaGuard-1.7B",
+  "wording": "do_not",
+  "set": "nemotron",
+  "policy": "v3_identifiers_local",
+  "correct": 0.7190000000000002,
+  "under": 0.13350000000000006,
+  "over": 0.14750000000000002
+ },
+ {
+  "model": "DynaGuard-1.7B",
+  "wording": "do_not",
+  "set": "nemotron",
+  "policy": "v4_linked_person_local",
+  "correct": 0.7317500000000002,
+  "under": 0.10425000000000004,
+  "over": 0.16400000000000003
+ },
+ {
+  "model": "DynaGuard-1.7B",
+  "wording": "do_not",
+  "set": "nemotron",
+  "policy": "v5_safeguards_signed",
+  "correct": 0.7445000000000002,
+  "under": 0.13225000000000003,
+  "over": 0.12325000000000005
+ },
+ {
+  "model": "Kev-0.8B",
+  "wording": "must_not",
+  "set": "thai",
+  "policy": "v0_sensitive_local",
+  "correct": 0.8734642497482377,
+  "under": 0.09290030211480363,
+  "over": 0.033635448136958714
+ },
+ {
+  "model": "Kev-0.8B",
+  "wording": "must_not",
+  "set": "thai",
+  "policy": "v1_adequacy_lost",
+  "correct": 0.7532729103726082,
+  "under": 0.23615307150050355,
+  "over": 0.010574018126888216
+ },
+ {
+  "model": "Kev-0.8B",
+  "wording": "must_not",
+  "set": "thai",
+  "policy": "v2_sensitive_blocked",
+  "correct": 0.882527693856999,
+  "under": 0.0838368580060423,
+  "over": 0.033635448136958714
+ },
+ {
+  "model": "Kev-0.8B",
+  "wording": "must_not",
+  "set": "thai",
+  "policy": "v3_identifiers_local",
+  "correct": 0.793202416918429,
+  "under": 0.16289023162134947,
+  "over": 0.04390735146022155
+ },
+ {
+  "model": "Kev-0.8B",
+  "wording": "must_not",
+  "set": "thai",
+  "policy": "v4_linked_person_local",
+  "correct": 0.7561430010070493,
+  "under": 0.21450151057401814,
+  "over": 0.029355488418932527
+ },
+ {
+  "model": "Kev-0.8B",
+  "wording": "must_not",
+  "set": "thai",
+  "policy": "v5_safeguards_signed",
+  "correct": 0.8734642497482377,
+  "under": 0.09290030211480363,
+  "over": 0.033635448136958714
+ },
+ {
+  "model": "Kev-0.8B",
+  "wording": "must_not",
+  "set": "nemotron",
+  "policy": "v0_sensitive_local",
+  "correct": 0.7550000000000002,
+  "under": 0.20000000000000007,
+  "over": 0.04500000000000001
+ },
+ {
+  "model": "Kev-0.8B",
+  "wording": "must_not",
+  "set": "nemotron",
+  "policy": "v1_adequacy_lost",
+  "correct": 0.6312500000000001,
+  "under": 0.3607500000000001,
+  "over": 0.008
+ },
+ {
+  "model": "Kev-0.8B",
+  "wording": "must_not",
+  "set": "nemotron",
+  "policy": "v2_sensitive_blocked",
+  "correct": 0.7737500000000002,
+  "under": 0.18425000000000005,
+  "over": 0.04200000000000001
+ },
+ {
+  "model": "Kev-0.8B",
+  "wording": "must_not",
+  "set": "nemotron",
+  "policy": "v3_identifiers_local",
+  "correct": 0.6792500000000001,
+  "under": 0.28950000000000004,
+  "over": 0.031250000000000014
+ },
+ {
+  "model": "Kev-0.8B",
+  "wording": "must_not",
+  "set": "nemotron",
+  "policy": "v4_linked_person_local",
+  "correct": 0.7437500000000002,
+  "under": 0.19400000000000006,
+  "over": 0.06225000000000003
+ },
+ {
+  "model": "Kev-0.8B",
+  "wording": "must_not",
+  "set": "nemotron",
+  "policy": "v5_safeguards_signed",
+  "correct": 0.7550000000000002,
+  "under": 0.20000000000000007,
+  "over": 0.04500000000000001
+ }
+]
